@@ -24,6 +24,12 @@ body {
   box-shadow: 0 4px 12px rgba(26, 107, 237, 0.3); /* subtle glow */
 }
 
+@media (max-width: 1100px){
+  .para{
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+  }
+}
 
 ul{
   li{
