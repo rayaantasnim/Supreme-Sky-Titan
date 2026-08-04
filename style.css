@@ -5,7 +5,7 @@ body {
   padding-top: 70px;
   color: #222;
   margin-left: 20px;
-  margin-top: 0px;
+  margin-top: -20px;
   scroll-behavior: smooth;
 }
 
@@ -694,6 +694,7 @@ h6:hover {
   }
 
   body{
+    margin-top:-50px !important;
     margin-left:5px !important;
     margin-right:5px !important;
   }
@@ -802,4 +803,61 @@ h6:hover {
   .section.anthem p{
     font-size:14px;
   }  
+}
+
+
+a {
+  all: unset !important; /* removes every inherited/default style */
+  display: inline-block !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  background: none !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+a:hover {
+  all: unset !important; /* ensures hover doesn't add anything */
+  display: inline-block !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  background: none !important;
+  color: inherit !important;
+  text-decoration: none !important;
+  cursor: pointer !important;
+}
+
+.para {
+  font-family: "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+  color: #222;
+  background: linear-gradient(to right, #fdfdfd, #f7f7f7);
+  padding: 20px;
+  border-left: 5px solid #c00;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Hover effect */
+.para:hover {
+  background: linear-gradient(to right, #fff, #f0f0f0);
+  border-left-color: #e60023;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  color: #111;
+}
+
+/* Media query for screens less than 1100px */
+@media (max-width: 1100px) {
+  .para {
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 15px;
+    border-left: 4px solid #900;
+  }
 }
